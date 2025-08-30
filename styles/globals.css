@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ring: theme(colors.teal.500);
+}
+
+/* Typography */
+@layer base {
+  h1 {
+    @apply text-4xl md:text-6xl font-bold tracking-tight;
+  }
+  h2 {
+    @apply text-3xl md:text-5xl font-bold tracking-tight;
+  }
+  h3 {
+    @apply text-2xl md:text-3xl font-bold tracking-tight;
+  }
+  p {
+    @apply text-gray-300;
+  }
+  
+  /* Custom brand styling */
+  .brand-text {
+    @apply font-black tracking-widest;
+  }
+  
+  .brand-cloud {
+    @apply text-teal-400;
+  }
+  
+  .brand-tech {
+    @apply text-teal-400;
+  }
+  
+  .brand-n {
+    @apply text-white font-light;
+  }
+}
+
+/* Components */
+@layer components {
+  .container-section {
+    @apply max-w-7xl mx-auto px-4 md:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-md bg-teal-500 text-black font-medium px-5 py-3 hover:bg-teal-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-teal-500 focus-visible:ring-offset-surface transition;
+  }
+  .card {
+    @apply bg-surface/60 backdrop-blur rounded-xl border border-white/10 shadow-xl;
+  }
+}
+
+
